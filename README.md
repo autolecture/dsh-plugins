@@ -36,6 +36,12 @@ The command line cannot change the desktop app (`--profile desktop` is refused b
 
 Then just ask: “Make a picture of a bookshop on a rainy evening.”
 
+## Works well with
+
+Made by others, installed from their own repository:
+
+- **[HyperFrames](https://github.com/STARDUSTLC666/dsh-hyperframes)** by STARDUSTLC666, MIT licence: makes animations from web code and exports video. We contributed [a change](https://github.com/STARDUSTLC666/dsh-hyperframes/pull/7) to it; AutoLecture Studio uses [its own trimmed version](https://github.com/scao7/dsh-hyperframes/tree/autolecture).
+
 ## Tests
 
 `npm install && npm test`. The tests use stand-ins for ComfyUI and for the engine, so they need neither a graphics card nor a download.

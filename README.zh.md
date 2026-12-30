@@ -36,6 +36,12 @@ dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-comfyui-v
 
 装好直接说：「画一张雨夜的书店」。
 
+## 搭配使用
+
+别人做的插件，到它自己的仓库里装：
+
+- **[HyperFrames](https://github.com/STARDUSTLC666/dsh-hyperframes)**，作者 STARDUSTLC666，MIT 许可：用网页代码做动画，导出视频。我们给它贡献过[一处改动](https://github.com/STARDUSTLC666/dsh-hyperframes/pull/7)；AutoLecture Studio 用的是[我们精简过的定制版](https://github.com/scao7/dsh-hyperframes/tree/autolecture)。
+
 ## 测试
 
 `npm install && npm test`。测试用的是假的 ComfyUI 和假的出图程序，不需要显卡，也不下载模型。
