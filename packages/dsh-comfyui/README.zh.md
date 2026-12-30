@@ -6,11 +6,19 @@
 
 ## 安装
 
-```sh
-dsh plugin --profile web add github:scao7/autolecture-dsh-plugins#path:/packages/comfyui
+在 DSH 里打开「插件 > 添加插件」，粘贴这个地址，点「安装」：
+
+```
+github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
 ```
 
-重启 DSH，打开 ComfyUI。如果它的地址不是 `http://127.0.0.1:8188`，在「插件 > ComfyUI（AutoLecture）」里改，再点「测试连接」。
+或者用命令行（桌面版只能用上面的办法），装完重启 DSH：
+
+```sh
+dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
+```
+
+打开 ComfyUI。如果它的地址不是 `http://127.0.0.1:8188`，在「插件 > ComfyUI（AutoLecture）」里改，再点「测试连接」。
 
 ## 使用
 
@@ -25,6 +33,16 @@ dsh plugin --profile web add github:scao7/autolecture-dsh-plugins#path:/packages
 | `comfyui_cancel` | 停掉 |
 
 不需要 Python，不用装自定义节点，也不改 ComfyUI 的设置。遇到同名文件不会覆盖。
+
+## 从外面预设
+
+`$DSH_HOME/cordis.patch.yml`，或者别的组合包的 patch，都可以设地址：
+
+```yaml
+- id: autolecture-comfyui
+  config:
+    address: http://127.0.0.1:8000
+```
 
 ## 它不做什么
 

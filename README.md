@@ -6,23 +6,35 @@ Two plugins for DSH. Ask the assistant for a picture or a short video; it is mad
 
 | Plugin | What it does | For whom |
 |---|---|---|
-| [Stable Diffusion](packages/stable-diffusion/README.md) | Makes pictures, changes pictures, turns a picture into a short video. Downloads the engine and the models itself, after asking you. | You have a graphics card and nothing set up yet |
-| [ComfyUI](packages/comfyui/README.md) | Runs workflows on the ComfyUI you already have. | You use ComfyUI |
+| [Stable Diffusion](packages/dsh-stable-diffusion/README.md) | Makes pictures, changes pictures, turns a picture into a short video. Downloads the engine and the models itself, after asking you. | You have a graphics card and nothing set up yet |
+| [ComfyUI](packages/dsh-comfyui/README.md) | Runs workflows on the ComfyUI you already have. | You use ComfyUI |
 
-![The assistant made a picture in a DSH conversation](docs/screenshot.jpg)
+![The assistant made a picture in a DSH conversation](packages/dsh-stable-diffusion/docs/screenshot.jpg)
 
 *A real picture, made in 11 seconds on an RTX 2070 SUPER. The assistant's sentence comes from a test script.*
 
 ## Install
 
-Needs DSH 0.4 (tested with 0.4.0-rc.1). Install one or both, then restart DSH:
+Needs DSH 0.4 (tested with 0.4.0-rc.1). Each plugin is installed on its own. In DSH open **Plugins > Add plugin**, paste one of these addresses and press **Install**:
 
-```sh
-dsh plugin --profile web add github:scao7/autolecture-dsh-plugins#path:/packages/stable-diffusion
-dsh plugin --profile web add github:scao7/autolecture-dsh-plugins#path:/packages/comfyui
+```
+github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion
 ```
 
-`web` is the name of the profile you start DSH with. Then just ask: “Make a picture of a bookshop on a rainy evening.”
+```
+github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
+```
+
+Or on the command line (keep the quotes), then restart DSH:
+
+```sh
+dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion"
+dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
+```
+
+The command line cannot change the desktop app (`--profile desktop` is refused by DSH); use the Plugins page there.
+
+Then just ask: “Make a picture of a bookshop on a rainy evening.”
 
 ## Tests
 
@@ -30,4 +42,4 @@ dsh plugin --profile web add github:scao7/autolecture-dsh-plugins#path:/packages
 
 ## About
 
-Made by [AutoLecture](https://autolecture.ai), [MIT licence](LICENSE). Built for DeepSeek Harness (DSH) with its public plugin interfaces; not made or endorsed by DeepSeek, ComfyUI or Stability AI.
+Made by [AutoLecture](https://autolecture.ai), [MIT licence](LICENSE); what the plugins use and download is listed in [THIRD_PARTY.md](THIRD_PARTY.md). Built for DeepSeek Harness (DSH) with its public plugin interfaces; not made or endorsed by DeepSeek, ComfyUI or Stability AI.
