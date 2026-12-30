@@ -1,22 +1,45 @@
+<div align="center">
+
+<img src="docs/banner.zh.webp" alt="给 DSH 用的插件" width="100%">
+
 # AutoLecture 的 DSH 插件
 
-[English](README.md) | 中文
+每个插件有自己的仓库，这一页是目录。
 
-给 DSH 用的插件。每个插件有自己的仓库，这一页是目录。
+[English](README.md) · **中文**
 
-| 插件 | 做什么 | 适合谁 |
-|---|---|---|
-| [Stable Diffusion](https://github.com/autolecture/dsh-stable-diffusion) | 出图、改图、把一张图变成一小段视频。程序和模型它自己下载，下载前先问你。 | 有显卡，还什么都没装 |
-| [ComfyUI](https://github.com/autolecture/dsh-comfyui) | 在你已有的 ComfyUI 上跑工作流。 | 已经在用 ComfyUI |
+</div>
 
-在 DSH 里打开「插件 > 添加插件」，粘贴下面一个地址，点「安装」，再点「立即启用」：
+**怎么装：** 在 DSH 里打开「插件 > 添加插件」，粘贴它的地址，点「安装」，再点「立即启用」。
+
+### [Stable Diffusion](https://github.com/autolecture/dsh-stable-diffusion/blob/main/README.zh.md)
+
+<a href="https://github.com/autolecture/dsh-stable-diffusion/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/autolecture/dsh-stable-diffusion/main/docs/banner.zh.webp" alt="就在你的电脑上出图" width="100%"></a>
+
+出图、改图、把一张图变成一小段视频。程序和模型它自己下载，下载前先问你。 *适合有显卡、还什么都没装的人。*
 
 ```
 github:autolecture/dsh-stable-diffusion#v0.1.0
 ```
 
+### [ComfyUI](https://github.com/autolecture/dsh-comfyui/blob/main/README.zh.md)
+
+<a href="https://github.com/autolecture/dsh-comfyui/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/autolecture/dsh-comfyui/main/docs/banner.zh.webp" alt="说一句话，用你的 ComfyUI" width="100%"></a>
+
+在你已有的 ComfyUI 上跑工作流。 *适合已经在用 ComfyUI 的人。*
+
 ```
 github:autolecture/dsh-comfyui#v0.1.0
+```
+
+### [手绘主题](https://github.com/autolecture/dsh-hand-drawn-theme/blob/main/README.zh.md)
+
+<a href="https://github.com/autolecture/dsh-hand-drawn-theme/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/autolecture/dsh-hand-drawn-theme/main/docs/banner.zh.webp" alt="换个模型，她就换身衣服" width="100%"></a>
+
+纸张底色、手绘图标，还有一位小导演：你选哪个模型，她就换哪套衣服。 *适合整天对着 DSH 的人。*
+
+```
+github:autolecture/dsh-hand-drawn-theme#v0.1.0
 ```
 
 ## 搭配使用
@@ -27,6 +50,8 @@ github:autolecture/dsh-comfyui#v0.1.0
 
 ## 关于
 
-[AutoLecture](https://autolecture.ai) 出品，[MIT 许可](LICENSE)。按 DeepSeek Harness（DSH）公开的插件接口编写；不是 DeepSeek、ComfyUI 或 Stability AI 的官方产品，也没有得到它们的背书。
+[AutoLecture](https://autolecture.ai) 出品。代码是 [MIT 许可](LICENSE)。**形象、标志和横幅 © 2026 AutoLecture，保留所有权利**，[可以怎么用看这里](https://github.com/autolecture/dsh-hand-drawn-theme/blob/main/art/LICENSE.md)。
 
-插件原来就放在这个仓库里。两个标签都留着，旧的安装地址还能用；新版本只在上面各自的仓库里发。
+按 DeepSeek Harness（DSH）公开的插件接口编写；不是 DeepSeek、ComfyUI、Stability AI、Anthropic 或 OpenAI 的官方产品，也没有得到它们的背书。
+
+前两个插件原来就放在这个仓库里。两个标签都留着，旧的安装地址还能用；新版本只在上面各自的仓库里发。
