@@ -1,9 +1,0 @@
-{
-  "name": "dsh-plugins",
-  "private": true,
-  "type": "module",
-  "license": "MIT",
-  "workspaces": ["packages/*"],
-  "scripts": { "test": "node --test \"packages/*/test/*.test.js\" .github/same.test.js" },
-  "engines": { "node": ">=24" }
-}

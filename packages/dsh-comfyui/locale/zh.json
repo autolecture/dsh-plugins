@@ -1,6 +1,0 @@
-{
-  "meta": {
-    "title": "ComfyUI（AutoLecture）",
-    "description": "让助手用你自己的 ComfyUI 跑工作流，出来的图和视频存进当前工作文件夹，并显示在对话里。"
-  }
-}
