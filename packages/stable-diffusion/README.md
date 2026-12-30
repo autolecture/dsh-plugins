@@ -2,7 +2,7 @@
 
 English | [中文](README.zh.md)
 
-Lets the DSH assistant make pictures, change pictures and turn a picture into a short silent video, all on your own computer. It uses [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp). No Python, no account, no cost per picture; after the download it works offline.
+Lets the DSH assistant make pictures, change pictures and turn a picture into a short silent video, all on your own computer. It uses [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp). No Python, no account, no cost per picture; after the download, making them needs no internet (the assistant itself still does).
 
 ## Install
 

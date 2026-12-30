@@ -2,7 +2,7 @@
 
 [English](README.md) | 中文
 
-让 DSH 助手在你自己的电脑上出图、改图、把一张图变成一小段无声视频。用的是 [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)。不需要 Python，不用注册，出图不花钱；下载完以后断网也能用。
+让 DSH 助手在你自己的电脑上出图、改图、把一张图变成一小段无声视频。用的是 [stable-diffusion.cpp](https://github.com/leejet/stable-diffusion.cpp)。不需要 Python，不用注册，出图不花钱；下载完以后，出图本身不用联网（助手还是要的）。
 
 ## 安装
 
