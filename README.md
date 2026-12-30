@@ -15,7 +15,7 @@ Two plugins for DSH. Ask the assistant for a picture or a short video; it is mad
 
 ## Install
 
-Needs DSH 0.4 (tested with 0.4.0-rc.1). Each plugin is installed on its own. In DSH open **Plugins > Add plugin**, paste one of these addresses and press **Install**:
+Needs DSH 0.4 (tested with 0.4.0-rc.1). Each plugin is installed on its own. In DSH open **Plugins > Add plugin**, paste one of these addresses and press **Install**, then **Enable now**:
 
 ```
 github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion

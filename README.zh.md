@@ -15,7 +15,7 @@
 
 ## 安装
 
-需要 DSH 0.4（在 0.4.0-rc.1 上测过）。每个插件单独装。在 DSH 里打开「插件 > 添加插件」，粘贴下面一个地址，点「安装」：
+需要 DSH 0.4（在 0.4.0-rc.1 上测过）。每个插件单独装。在 DSH 里打开「插件 > 添加插件」，粘贴下面一个地址，点「安装」，再点「立即启用」：
 
 ```
 github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion

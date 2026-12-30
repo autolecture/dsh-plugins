@@ -6,7 +6,7 @@ Lets the DSH assistant use your own ComfyUI: it looks up your models and nodes, 
 
 ## Install
 
-In DSH open **Plugins > Add plugin**, paste this address and press **Install**:
+In DSH open **Plugins > Add plugin**, paste this address and press **Install**, then **Enable now**:
 
 ```
 github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
