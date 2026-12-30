@@ -26,10 +26,10 @@ github:autolecture/dsh-stable-diffusion#v0.1.0
 
 <a href="https://github.com/autolecture/dsh-comfyui"><img src="https://raw.githubusercontent.com/autolecture/dsh-comfyui/main/docs/banner.webp" alt="Your ComfyUI, from a conversation" width="100%"></a>
 
-Runs workflows on the ComfyUI you already have. *For you if you use ComfyUI.*
+Runs ComfyUI workflows: on the ComfyUI you have, or on one it installs for you, without a window. *For you if you want workflows and your own models.*
 
 ```
-github:autolecture/dsh-comfyui#v0.1.0
+github:autolecture/dsh-comfyui#v0.2.0
 ```
 
 ### [Hand-drawn theme](https://github.com/autolecture/dsh-hand-drawn-theme)

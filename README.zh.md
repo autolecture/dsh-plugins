@@ -26,10 +26,10 @@ github:autolecture/dsh-stable-diffusion#v0.1.0
 
 <a href="https://github.com/autolecture/dsh-comfyui/blob/main/README.zh.md"><img src="https://raw.githubusercontent.com/autolecture/dsh-comfyui/main/docs/banner.zh.webp" alt="说一句话，用你的 ComfyUI" width="100%"></a>
 
-在你已有的 ComfyUI 上跑工作流。 *适合已经在用 ComfyUI 的人。*
+跑 ComfyUI 工作流：你有 ComfyUI 就接上你的，没有就替你装一个不带界面的。 *适合要用工作流、要用自己模型的人。*
 
 ```
-github:autolecture/dsh-comfyui#v0.1.0
+github:autolecture/dsh-comfyui#v0.2.0
 ```
 
 ### [手绘主题](https://github.com/autolecture/dsh-hand-drawn-theme/blob/main/README.zh.md)
