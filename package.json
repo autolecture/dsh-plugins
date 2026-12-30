@@ -1,5 +1,5 @@
 {
-  "name": "autolecture-dsh-plugins",
+  "name": "dsh-plugins",
   "private": true,
   "type": "module",
   "license": "MIT",

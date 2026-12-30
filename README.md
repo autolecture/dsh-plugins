@@ -18,18 +18,18 @@ Two plugins for DSH. Ask the assistant for a picture or a short video; it is mad
 Needs DSH 0.4 (tested with 0.4.0-rc.1). Each plugin is installed on its own. In DSH open **Plugins > Add plugin**, paste one of these addresses and press **Install**, then **Enable now**:
 
 ```
-github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion
+github:autolecture/dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion
 ```
 
 ```
-github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
+github:autolecture/dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
 ```
 
 Or on the command line (keep the quotes), then restart DSH:
 
 ```sh
-dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion"
-dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
+dsh plugin --profile web add "github:autolecture/dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion"
+dsh plugin --profile web add "github:autolecture/dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
 ```
 
 The command line cannot change the desktop app (`--profile desktop` is refused by DSH); use the Plugins page there.

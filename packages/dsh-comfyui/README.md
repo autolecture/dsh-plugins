@@ -9,13 +9,13 @@ Lets the DSH assistant use your own ComfyUI: it looks up your models and nodes, 
 In DSH open **Plugins > Add plugin**, paste this address and press **Install**, then **Enable now**:
 
 ```
-github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
+github:autolecture/dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
 ```
 
 Or on the command line (not for the desktop app), then restart DSH:
 
 ```sh
-dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
+dsh plugin --profile web add "github:autolecture/dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
 ```
 
 Open ComfyUI. If its address is not `http://127.0.0.1:8188`, set it in **Plugins > ComfyUI by AutoLecture** and press **Test connection**.

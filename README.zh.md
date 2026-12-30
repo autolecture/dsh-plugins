@@ -18,18 +18,18 @@
 需要 DSH 0.4（在 0.4.0-rc.1 上测过）。每个插件单独装。在 DSH 里打开「插件 > 添加插件」，粘贴下面一个地址，点「安装」，再点「立即启用」：
 
 ```
-github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion
+github:autolecture/dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion
 ```
 
 ```
-github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
+github:autolecture/dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui
 ```
 
 也可以用命令行（引号要留着），装完重启 DSH：
 
 ```sh
-dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion"
-dsh plugin --profile web add "github:scao7/autolecture-dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
+dsh plugin --profile web add "github:autolecture/dsh-plugins#dsh-stable-diffusion-v0.1.0&path:/packages/dsh-stable-diffusion"
+dsh plugin --profile web add "github:autolecture/dsh-plugins#dsh-comfyui-v0.1.0&path:/packages/dsh-comfyui"
 ```
 
 命令行改不了桌面版（DSH 会拒绝 `--profile desktop`），桌面版请用插件页面装。
