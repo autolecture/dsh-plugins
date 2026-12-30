@@ -11,6 +11,7 @@ export const name = 'autolecture-stable-diffusion'
 export const inject = ['tools', 'fs', 'workingDirectory', 'subprocess', 'jobs']
 export const Config = z.object({
   folder: z.string().default('').volatile().description('Folder for the engine and the models, up to 16 GB. Empty: inside the DSH folder. 放模型的文件夹，最多约 16 GB；不填就放在 DSH 自己的文件夹里。'),
+  mirrors: z.dict(z.string().pattern(/^https?:\/\//)).default({}).description('Other places to download from: { "<start of an address in downloads.json>": "<what to put there instead>" }. Every file is still checked against its sha256. 换下载地址：左边是 downloads.json 里地址的开头，右边是换成什么；文件照样核对 sha256。'),
 })
 
 const USES = ['image', 'video']
@@ -27,6 +28,11 @@ function side(name, value, step, max) {
 export function apply(ctx, config) {
   const folder = () => config.folder.get().trim() || dshPath('data', 'stable-diffusion')
   let download // the running download: { use, id, progress }
+
+  const source = (url) => {
+    const [from, to] = Object.entries(config.mirrors).find(([start]) => url.startsWith(start)) ?? ['', '']
+    return to + url.slice(from.length)
+  }
 
   const engine = new Engine((use, port) => ctx.subprocess.spawn({
     argv: [join(engineFolder(folder(), variant()), process.platform === 'win32' ? 'sd-server.exe' : 'sd-server'),
@@ -64,7 +70,7 @@ export function apply(ctx, config) {
     },
     output: plain,
     async execute({ for: use, agreed }, exec) {
-      const where = folder(), kind = variant(), parts = await missing(where, use, kind)
+      const where = folder(), kind = variant(), parts = (await missing(where, use, kind)).map(p => ({ ...p, url: source(p.url) }))
       if (!parts.length) return { ready: true, folder: where }
       if (download) return { ready: false, downloading: download.use, job: download.id, progress: download.progress }
       const bytes = parts.reduce((n, p) => n + p.bytes, 0)

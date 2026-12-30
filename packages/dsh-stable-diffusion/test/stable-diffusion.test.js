@@ -34,7 +34,7 @@ async function fakeDownloads(t, { cut = false, spoil = '' } = {}) {
 }
 
 /** The plugin with the DSH services it asks for; `tar` and `sd-server` are played by Node. */
-async function start(t, { policy = 'ask', installed = false } = {}) {
+async function start(t, { policy = 'ask', installed = false, mirrors = {} } = {}) {
   const root = await mkdtemp(join(tmpdir(), 'dsh-sd-')), work = join(root, 'work'), folder = join(root, 'models here'), tools = {}, offs = [], jobs = [], children = []
   await mkdir(work)
   let guard
@@ -68,7 +68,7 @@ async function start(t, { policy = 'ask', installed = false } = {}) {
       processPath: path => path,
     },
   }
-  plugin.apply(ctx, { folder: { get: () => folder } })
+  plugin.apply(ctx, { folder: { get: () => folder }, mirrors })
   t.after(async () => { for (const off of offs) await off?.(); await rm(root, { recursive: true, maxRetries: 5 }) })
   const agent = { id: 'a', session: {} }
   return { tools, work, folder, jobs, children, guard: args => guard({ name: 'sd_setup', arguments: args, agent }, () => 'next'),
@@ -109,6 +109,16 @@ test('with full access DSH shows no card, so the assistant is told to ask', supp
   await fakeDownloads(t); const { run, guard } = await start(t, { policy: 'never' })
   assert.match((await run('sd_setup', { for: 'video' })).next, /only after they said yes/)
   assert.equal(await guard({ for: 'video', agreed: true }), 'next')
+})
+
+test('downloads from another place when the configuration says so', supported, async (t) => {
+  const { asked } = await fakeDownloads(t), here = new URL(pinned.image[0].url).origin
+  for (const part of [...pinned.engine[BUILD], ...pinned.image]) part.url = `https://far.invalid/x/${part.file}`
+  const { run, jobs } = await start(t, { mirrors: { 'https://other.invalid/': 'https://wrong.invalid/', 'https://far.invalid/x/': `${here}/` } })
+  assert.equal((await run('sd_setup', { for: 'image' })).needs[0].from, new URL(here).host)
+  await run('sd_setup', { for: 'image', agreed: true })
+  assert.equal((await jobs[0].hooks.done).status, 'completed'); assert.equal(asked.length, 3 + pinned.engine[BUILD].length)
+  assert.throws(() => plugin.Config({ mirrors: { 'https://a/': 'hf-mirror.com' } }), /mirrors|expected/i)
 })
 
 test('a file with the wrong sha256 is thrown away', supported, async (t) => {

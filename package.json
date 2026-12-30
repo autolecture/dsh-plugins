@@ -4,6 +4,6 @@
   "type": "module",
   "license": "MIT",
   "workspaces": ["packages/*"],
-  "scripts": { "test": "node --test \"packages/*/test/*.test.js\" \"test/*.test.js\"" },
+  "scripts": { "test": "node --test \"packages/*/test/*.test.js\" .github/same.test.js" },
   "engines": { "node": ">=24" }
 }

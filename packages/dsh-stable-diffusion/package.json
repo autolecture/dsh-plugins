@@ -1,12 +1,12 @@
 {
-  "name": "@autolecture/dsh-comfyui",
+  "name": "@autolecture/dsh-stable-diffusion",
   "version": "0.1.0",
-  "description": "Use your own ComfyUI from DSH: look up models and nodes, run API-format workflows, follow and cancel them, and get the pictures and videos in your working folder and in the conversation.",
+  "description": "Pictures and short videos made on your own computer from DSH: text to picture, editing with reference pictures, picture to video. Runs stable-diffusion.cpp with openly licensed models; no account, no Python.",
   "type": "module",
   "license": "MIT",
   "author": "AutoLecture",
-  "repository": { "type": "git", "url": "git+https://github.com/scao7/autolecture-dsh-plugins.git", "directory": "packages/comfyui" },
-  "keywords": ["dsh", "dsh-plugin", "comfyui"],
+  "repository": { "type": "git", "url": "git+https://github.com/scao7/autolecture-dsh-plugins.git", "directory": "packages/dsh-stable-diffusion" },
+  "keywords": ["dsh", "dsh-plugin", "stable-diffusion", "stable-diffusion.cpp", "flux", "wan"],
   "main": "./index.js",
   "exports": {
     ".": "./index.js",
@@ -14,7 +14,8 @@
     "./package.json": "./package.json",
     "./locale/*.json": "./locale/*.json"
   },
-  "files": ["index.js", "comfy.js", "files.js", "client.js", "cordis.patch.yml", "locale/*.json"],
+  "files": ["index.js", "engine.js", "install.js", "downloads.json", "files.js", "client.js", "cordis.patch.yml", "locale/*.json"],
+  "os": ["win32", "darwin"],
   "engines": { "node": ">=24", "dsh": ">=0.4.0-rc.1 <0.5.0" },
   "dsh": {
     "bundle": { "patch": "./cordis.patch.yml" },
@@ -35,11 +36,13 @@
   "peerDependencies": {
     "@deepseek-ai/cordis": "~4.3.0",
     "@deepseek-ai/dsh-error": ">=0.4.0-rc.1 <0.5.0",
+    "@deepseek-ai/dsh-home-paths": ">=0.4.0-rc.1 <0.5.0",
     "@deepseek-ai/dsh-tools": ">=0.4.0-rc.1 <0.5.0"
   },
   "devDependencies": {
     "@deepseek-ai/cordis": "~4.3.0",
     "@deepseek-ai/dsh-error": "0.4.0-rc.1",
+    "@deepseek-ai/dsh-home-paths": "0.4.0-rc.1",
     "@deepseek-ai/dsh-tools": "0.4.0-rc.1"
   }
 }
